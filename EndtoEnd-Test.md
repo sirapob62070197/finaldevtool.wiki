@@ -1,6 +1,11 @@
 End to End test
 ----------------
 * ใช้ตัว Cypress
-* ขั้นตอนการรัน
+* install dependencies
 
--cd frontend
+-cd client-side
+-yarn install
+* run Cypress
+
+* cd client-side
+* yarn run cypress open

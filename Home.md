@@ -1,1 +1,8 @@
-Welcome to the finaldevtool wiki!
+feature ลงทะเบียนจองคิว
+--------
+-Frontend
+nuxt.js
+-Backend
+mongodb
+
+

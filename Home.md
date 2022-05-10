@@ -1,5 +1,6 @@
 feature ลงทะเบียนจองคิว
 * [TASK 1](https://github.com/peetnawapol/project-01-software-dev-tool/wiki/TASK-1)
+* [Test]EndtoEnd Test
 
 ## Project Development Tools
 > [Trello](https://trello.com/b/spnqI0pn/project-pay-me-if-you-can)
